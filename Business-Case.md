@@ -63,3 +63,5 @@ Mercado nichado
 https://www.cronoshare.com.br/quanto-custa/agencia-marketing-digital
 
 https://syndicode.com/blog/marketplace-development-cost-calculation/
+
+https://ads.google.com/home/pricing/
