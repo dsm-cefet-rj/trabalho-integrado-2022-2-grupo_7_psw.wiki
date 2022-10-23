@@ -59,3 +59,5 @@ Mercado nichado
 ## Referências
 
 [Valor Presente Líquido.xlsx](https://github.com/dsm-cefet-rj/trabalho-integrado-2022-2-grupo_7_psw/files/9847664/Valor.Presente.Liquido.xlsx)
+
+https://www.cronoshare.com.br/quanto-custa/agencia-marketing-digital
